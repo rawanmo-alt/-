@@ -1,0 +1,6 @@
+{
+  "name": "QuantAI - AI Market Intelligence & Price Forecasting Platform",
+  "description": "منصة عالمية احترافية لتحليل الأسواق المالية والتنبؤ بالأسعار باستخدام الذكاء الاصطناعي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
