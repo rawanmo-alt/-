@@ -1,13 +1,14 @@
 import express from 'express';
 import path from 'path';
-import { fileURLToPath } from 'url';
 import { GoogleGenAI } from '@google/genai';
 import dotenv from 'dotenv';
 
 dotenv.config();
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+// NOTE: __filename/__dirname via import.meta.url were removed here — they were unused
+// (the app uses process.cwd() below instead) and broke at runtime once the build step
+// bundles this file to CommonJS (esbuild --format=cjs), because import.meta.url is not
+// available in CJS output, causing: ERR_INVALID_ARG_TYPE at fileURLToPath(undefined).
 
 async function startServer() {
   const app = express();
